@@ -8,8 +8,9 @@ import sys
 ALLOWED = frozenset({
     "README.md", "SECURITY.md", ".gitignore",
     "tools/privacy_preflight.py", "tests/test_privacy_preflight.py",
+    "docs/RESEARCH_METHODS.md", "docs/REPOSITORIES.md", "docs/HISTORICAL_DATES.md",
 })
-ALLOWED_DIRS = frozenset({"tools", "tests"})
+ALLOWED_DIRS = frozenset({"tools", "tests", "docs"})
 CACHE_DIRS = frozenset({".git", "__pycache__"})
 MAX_BYTES = 256 * 1024
 
