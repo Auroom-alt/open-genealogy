@@ -39,6 +39,14 @@ Use stable identifiers rather than real identities in shared examples:
 
 Preserve source and claim separately. Never interpolate missing text, invent a citation, infer kinship solely from a shared surname, or treat absence from OCR as proof of absence.
 
+## Public research documentation
+
+- [Research methods (Russian)](docs/RESEARCH_METHODS.md): T01–T25 modules, 56 source types, query generation, duplicate-copy search, blind review and search orchestration.
+- [Repository catalogue (Russian)](docs/REPOSITORIES.md): 44 public repository categories, with access caveats and two additional manuscript subcollections.
+- [Historical dates (Russian)](docs/HISTORICAL_DATES.md): historical Cyrillic numerals, dates written in words, eras, indictions and calendar conversion requirements with synthetic examples.
+
+These documents describe proposed capabilities rather than implemented features. Public repository links do not grant permission to automate, download or republish content.
+
 ## Quick start
 
 From the project directory with Python 3.10 or newer (standard library only):
