@@ -23,6 +23,14 @@ class PreflightTests(unittest.TestCase):
         self.write("data/sample.ged", "synthetic")
         self.assertTrue(any("unreviewed filename" in p for p in inspect_tree(self.root)))
 
+    def test_documentation_allowlist(self):
+        self.write("docs/RESEARCH_METHODS.md", "Synthetic method")
+        self.write("docs/REPOSITORIES.md", "https://example.invalid/")
+        self.write("docs/HISTORICAL_DATES.md", "Synthetic date")
+        self.assertEqual(inspect_tree(self.root), [])
+        self.write("docs/private-report.md", "synthetic fixture")
+        self.assertTrue(any("unreviewed filename" in p for p in inspect_tree(self.root)))
+
     def test_contact_and_token(self):
         self.write("README.md", "demo" + "@" + "example.invalid\n"
                    + "ghp_" + "X" * 25 + "\n"
