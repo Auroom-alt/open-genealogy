@@ -8,6 +8,8 @@ An open-source-oriented research toolkit starter for evidence-based genealogy. T
 
 ## Research workflow
 
+**Intake (planned):** begin with a single usable clue or a free-form family story. Ask only the most informative missing questions, accept unknowns, preserve provenance and competing hypotheses, and establish which materials may be searched, stored or shared. Do not delay research until a full questionnaire is completed.
+
 1. **Coordinator** defines research questions, date ranges and scope. Assign unique IDs to people and hypotheses; do not merge similarly named people.
 2. **Discovery researcher** generates queries from combinations of spelling, place, era, profession, kinship, institution and record type. Searches repository catalogues, scans and independent collections.
 3. **Transcriber** reads original folios or images independently. Records uncertain characters without silently correcting names or dates; preserves old-calendar and original-language forms.
@@ -41,7 +43,7 @@ Preserve source and claim separately. Never interpolate missing text, invent a c
 
 ## Public research documentation
 
-- [Research methods (Russian)](docs/RESEARCH_METHODS.md): T01–T25 modules, 56 source types, query generation, duplicate-copy search, blind review and search orchestration.
+- [Research methods (Russian)](docs/RESEARCH_METHODS.md): T01–T26 modules, 57 source types, adaptive intake, query generation, duplicate-copy search, blind review and search orchestration.
 - [Repository catalogue (Russian)](docs/REPOSITORIES.md): 44 public repository categories, with access caveats and two additional manuscript subcollections.
 - [Historical dates (Russian)](docs/HISTORICAL_DATES.md): historical Cyrillic numerals, dates written in words, eras, indictions and calendar conversion requirements with synthetic examples.
 
